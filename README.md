@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FF6B1A&center=true&vCenter=true&width=750&lines=Oi%2C+eu+sou+o+Itallo+%F0%9F%91%8B;Estudante+de+TI+%7C+Automa%C3%A7%C3%A3o+e+Bots;Construindo+projetos+com+c%C3%B3digo+e+criatividade)](https://git.io/typing-svg)
 
